@@ -1,0 +1,16 @@
+[
+    {
+        "data": "26/05/26",
+        "descricao": "salário",
+        "categoria": "Salário",
+        "tipo": "Receita",
+        "valor": 1640.0
+    },
+    {
+        "data": "26/05/26",
+        "descricao": "aluguel",
+        "categoria": "Moradia",
+        "tipo": "Despesa",
+        "valor": 550.0
+    }
+]

@@ -1,0 +1,6 @@
+MoneyMind/
+├── main.py        → só inicia o app (3 linhas)
+├── interface.py   → toda a parte visual (Tkinter)
+├── logica.py      → funções de negócio (saldo, filtro, relatório...)
+├── dados.py       → salvar e carregar o JSON
+└── estilos.py     → cores, fontes e categorias
